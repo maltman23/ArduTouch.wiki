@@ -23,6 +23,7 @@ Creators:<br>
 Bill Alessi<br>
 
 This project is [Open Hardware](http://www.oshwa.org/definition/).<br>
-![Open Hardware](http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-800-px.png | width=100)
+![Open Hardware]
+<img src="http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-800-px.png" width="100">
 https://creativecommons.org/licenses/by-sa/3.0/
 ![CC BY-SA 3.0](http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png | width=100)
