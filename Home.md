@@ -18,6 +18,11 @@ This summer we are planning on having an ArduTouch Arduino library that will mak
 
 This summer we are planning on having a document that fully explains how the ArduTouch sketch and library work, so that those interested can learn Digital Signal Processing for audio generation.
 
-Creators:
-[Mitch Altman](https://en.wikipedia.org/wiki/Mitch_Altman)
-Bill Alessi
+Creators:<br>
+[Mitch Altman](https://en.wikipedia.org/wiki/Mitch_Altman)<br>
+Bill Alessi<br>
+
+This project is Open Hardware.
+![Open Hardware](http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-800-px.png)
+https://creativecommons.org/licenses/by-sa/3.0/
+![CC BY-SA 3.0](http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png)
