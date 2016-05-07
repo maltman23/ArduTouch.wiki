@@ -22,7 +22,7 @@ Creators:<br>
 [Mitch Altman](https://en.wikipedia.org/wiki/Mitch_Altman)<br>
 Bill Alessi<br>
 
-This project is Open Hardware.
+This project is [Open Hardware](http://www.oshwa.org/definition/).<br>
 ![Open Hardware](http://www.oshwa.org/wp-content/uploads/2014/03/oshw-logo-800-px.png)
 https://creativecommons.org/licenses/by-sa/3.0/
 ![CC BY-SA 3.0](http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png)
