@@ -1,5 +1,7 @@
 ![ArduTouch Music Synthesizer kit](http://cornfieldelectronics.com/cfe/images/projects/ArduTouch_LR.jpg)
 
+_[NOTE:  The Sketch (called DuoPoly) for the ArduTouch music synthesizer is a very preliminary, early version.]_
+
 ArduTouch Music Synthesizer is an inexpensive kit that anyone can complete successfully, even total beginners who've never made anything before. 
 
 Build it, and it works!  It is pre-programmed to make lots of cool, nasty, and beautiful sounds, and music.
